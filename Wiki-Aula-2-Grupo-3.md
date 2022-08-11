@@ -12,7 +12,7 @@
 ## Trabajo Práctico Ética y Deontología Profesional
 
 ### Respuestas:
-1er Pregutna: Si se comentieron infracciones.
-2da Pregunta: Han sido vulnerada la Ley 25323 en el articulo 4 y 5 donde dice que: Los datos objeto de tratamiento no pueden ser utilizados para finalidades distintas o incompatibles con aquellas que motivaron su obtención. y El tratamiento de datos personales es ilícito cuando el titular no hubiere prestado suconsentimiento 
-3ra Pregunta: haría la denuncia ante la Dirección Nacional de Protección de Datos Personales, con la finalidad que supriman mis datos personales de su base de datos
+1er Pregutna: Si se comentieron infracciones.  
+2da Pregunta: Han sido vulnerada la Ley 25323 en el articulo 4 y 5 donde dice que: Los datos objeto de tratamiento no pueden ser utilizados para finalidades distintas o incompatibles con aquellas que motivaron su obtención. y El tratamiento de datos personales es ilícito cuando el titular no hubiere prestado suconsentimiento.  
+3ra Pregunta: haría la denuncia ante la Dirección Nacional de Protección de Datos Personales, con la finalidad que supriman mis datos personales de su base de datos.  
 4ta Pregunta: El dueño de la veterinaria, por otorgar datos sensibles, y el Programador secundiariamente, por no preguntar que hacer con los datos
